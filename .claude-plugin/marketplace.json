@@ -11,8 +11,8 @@
       "source": {
         "source": "github",
         "repo": "dcamunas/model-router",
-        "ref": "v0.32.0",
-        "sha": "daad1e992816fb3ebb8c32f63ad99eac787faa9e"
+        "ref": "v0.32.1",
+        "sha": "2d28be4384422af3d3a991a3412dc84bd4a4e8bc"
       },
       "description": "Picks the model and effort for every Claude Code subagent by its risk, and checks and escalates the work that needs it.",
       "category": "productivity",
